@@ -28,7 +28,7 @@
 
 <!-- Changes from Qualcomm Innovation Center are provided under the following license: -->
 <!--                                                                                      -->
-<!-- Copyright (c) 2022, 2024, 2025 Qualcomm Innovation Center, Inc. All rights reserved. -->
+<!-- Copyright (c) 2022, 2024-2025 Qualcomm Innovation Center, Inc. All rights reserved.       -->
 <!--                                                                                      -->
 <!-- Redistribution and use in source and binary forms, with or without                   -->
 <!-- modification, are permitted (subject to the limitations in the                       -->
@@ -509,6 +509,7 @@
                 <priority>2</priority>
                 <channels>1</channels>
                 <snd_device_name>speaker-mono-2</snd_device_name>
+                <priority>2</priority>
             </usecase>
             <usecase>
                 <name>PAL_STREAM_ULTRASOUND</name>

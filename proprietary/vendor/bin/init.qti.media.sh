@@ -125,6 +125,8 @@ case "$target" in
                 elif [ $build_codename -le "16" ]; then
                     setprop vendor.netflix.bsp_rev "Q6450-36256-1"
                 //END BUGP17UPW-895
+                elif [ $build_codename -le "17" ]; then
+                    setprop vendor.netflix.bsp_rev "Q6450-36256-1"
                 fi
                 ;;
         esac

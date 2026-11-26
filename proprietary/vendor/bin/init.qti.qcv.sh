@@ -41,12 +41,15 @@ elif [ "$soc_id" -eq 557 ] || [ "$soc_id" -eq 577 ]; then
 elif [ "$soc_id" -eq 537 ] || [ "$soc_id" -eq 583 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM6450
-elif [ "$soc_id" -eq 663 ]; then
+elif [ "$soc_id" -eq 663 ] || [ "$soc_id" -eq 713 ] || [ "$soc_id" -eq 714 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM6475
 elif [ "$soc_id" -eq 631 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM6450Q
+elif [ "$soc_id" -eq 715 ]; then
+    setprop ro.vendor.qti.soc_name parrot
+    setprop ro.vendor.qti.soc_model SM6435
 elif [ "$soc_id" -eq 613 ] || [ "$soc_id" -eq 638 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM7435
@@ -56,4 +59,10 @@ elif [ "$soc_id" -eq 633 ] || [ "$soc_id" -eq 634 ]; then
 elif [ "$soc_id" -eq 568 ] || [ "$soc_id" -eq 602 ] || [ "$soc_id" -eq 653 ] || [ "$soc_id" -eq 654 ]; then
     setprop ro.vendor.qti.soc_name ravelin
     setprop ro.vendor.qti.soc_model SM4450
+elif [ "$soc_id" -eq 581 ]; then
+    setprop ro.vendor.qti.soc_name ravelin
+    setprop ro.vendor.qti.soc_model QCM4490
+elif [ "$soc_id" -eq 582 ]; then
+    setprop ro.vendor.qti.soc_name ravelin
+    setprop ro.vendor.qti.soc_model QCS4490
 fi
